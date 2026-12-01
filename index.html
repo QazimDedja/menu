@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f3eb">
+    <meta name="description" content="Food and drinks menu for Art Thur Bistro.">
+    <title>Menu | Art Thur Bistro</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Art Thur Bistro menu home">ART THUR</a>
+      <p class="eyebrow">MENU</p>
+      <h1>Good food, good company.</h1>
+    </header>
+
+    <main class="menu-shell">
+      <nav class="group-tabs" aria-label="Menu sections">
+        <button class="group-tab" type="button" data-group="drinks" aria-pressed="true">Drinks</button>
+        <button class="group-tab" type="button" data-group="food" aria-pressed="false">Food</button>
+      </nav>
+      <nav id="category-nav" class="category-nav" aria-label="Drink categories"></nav>
+      <div id="menu-content" class="menu-content" aria-live="polite"></div>
+    </main>
+
+    <footer class="site-footer">
+      <span>ART THUR</span>
+      <span>Prices in ALL</span>
+    </footer>
+  </body>
+</html>
