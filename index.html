@@ -21,6 +21,7 @@
       <nav class="group-tabs" aria-label="Menu sections">
         <button class="group-tab" type="button" data-group="drinks" aria-pressed="true">Drinks</button>
         <button class="group-tab" type="button" data-group="food" aria-pressed="false">Food</button>
+        <button class="group-tab" type="button" data-group="offers" aria-pressed="false">Offers</button>
       </nav>
       <nav id="category-nav" class="category-nav" aria-label="Drink categories"></nav>
       <div id="menu-content" class="menu-content" aria-live="polite"></div>
@@ -29,6 +30,32 @@
     <footer class="site-footer">
       <span>ART THUR</span>
       <span>Prices in ALL</span>
+      <button id="feedback-trigger" class="feedback-trigger" type="button">Share feedback</button>
     </footer>
+
+    <dialog id="feedback-dialog" class="feedback-dialog" aria-labelledby="feedback-title">
+      <div class="feedback-dialog-header">
+        <h2 id="feedback-title">Help us improve</h2>
+        <button class="feedback-close" type="button" data-close-feedback>Close</button>
+      </div>
+      <p class="feedback-intro">Tell us what you liked, what you didn't, or what we could change.</p>
+      <form id="feedback-form">
+        <label for="feedback-liked">What did you like?</label>
+        <textarea id="feedback-liked" name="liked" rows="3" maxlength="500"></textarea>
+
+        <label for="feedback-disliked">What didn't you like?</label>
+        <textarea id="feedback-disliked" name="disliked" rows="3" maxlength="500"></textarea>
+
+        <label for="feedback-improve">What would make the experience better?</label>
+        <textarea id="feedback-improve" name="improve" rows="3" maxlength="500"></textarea>
+
+        <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+        <div class="feedback-actions">
+          <button class="feedback-cancel" type="button" data-close-feedback>Cancel</button>
+          <button class="feedback-submit" type="submit">Email feedback</button>
+        </div>
+      </form>
+      <p class="feedback-note">This opens an email draft for you to review and send.</p>
+    </dialog>
   </body>
 </html>

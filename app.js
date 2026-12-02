@@ -1,12 +1,54 @@
 const categoryNav = document.querySelector("#category-nav");
 const menuContent = document.querySelector("#menu-content");
 const groupTabs = document.querySelectorAll(".group-tab");
+const feedbackDialog = document.querySelector("#feedback-dialog");
+const feedbackForm = document.querySelector("#feedback-form");
+const feedbackStatus = document.querySelector("#feedback-status");
+
+document.querySelector("#feedback-trigger").addEventListener("click", () => {
+  feedbackStatus.textContent = "";
+  feedbackDialog.showModal();
+});
+
+document.querySelectorAll("[data-close-feedback]").forEach((button) => {
+  button.addEventListener("click", () => feedbackDialog.close());
+});
+
+feedbackDialog.addEventListener("click", (event) => {
+  if (event.target === feedbackDialog) {
+    feedbackDialog.close();
+  }
+});
+
+feedbackForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const feedback = [
+    ["What you liked", document.querySelector("#feedback-liked").value.trim()],
+    ["What you didn't like", document.querySelector("#feedback-disliked").value.trim()],
+    ["What could be better", document.querySelector("#feedback-improve").value.trim()]
+  ];
+
+  if (!feedback.some(([, response]) => response)) {
+    feedbackStatus.textContent = "Please fill in at least one answer before continuing.";
+    document.querySelector("#feedback-liked").focus();
+    return;
+  }
+
+  const body = feedback
+    .map(([question, response]) => `${question}:\n${response || "Not provided"}`)
+    .join("\n\n");
+  const subject = encodeURIComponent("Art Thur Bistro menu feedback");
+  feedbackDialog.close();
+  window.location.href = `mailto:qazimdedja@gmail.com?subject=${subject}&body=${encodeURIComponent(body)}`;
+});
 
 function renderMenu(groupId) {
   const group = window.menuData[groupId];
   categoryNav.replaceChildren();
   menuContent.replaceChildren();
   categoryNav.setAttribute("aria-label", `${group.label} categories`);
+  categoryNav.hidden = group.categories.length < 2;
 
   group.categories.forEach((category) => {
     const link = document.createElement("a");
@@ -34,12 +76,21 @@ function renderMenu(groupId) {
     category.items.forEach((item) => {
       const card = document.createElement("article");
       card.className = "menu-item";
+      if (item.comingSoon) {
+        card.classList.add("is-coming-soon");
+      }
 
       const details = document.createElement("div");
       details.className = "item-details";
 
       const name = document.createElement("h3");
       name.textContent = item.name;
+      if (item.comingSoon) {
+        const status = document.createElement("span");
+        status.className = "item-status";
+        status.textContent = "Coming Soon";
+        name.append(" ", status);
+      }
       details.append(name);
 
       if (item.description) {
@@ -49,11 +100,15 @@ function renderMenu(groupId) {
         details.append(description);
       }
 
-      const price = document.createElement("span");
-      price.className = "item-price";
-      price.textContent = `${item.price} ALL`;
+      const itemElements = [details];
+      if (item.price !== undefined) {
+        const price = document.createElement("span");
+        price.className = "item-price";
+        price.textContent = `${item.price} ALL`;
+        itemElements.push(price);
+      }
 
-      card.append(details, price);
+      card.append(...itemElements);
       items.append(card);
     });
 

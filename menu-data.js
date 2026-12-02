@@ -1,4 +1,16 @@
 window.menuData = {
+  offers: {
+    label: "Offers",
+    categories: [
+      {
+        id: "offers",
+        title: "Offers / Ofertat",
+        items: [
+          { name: "Afternoon Briosh", price: 90 }
+        ]
+      }
+    ]
+  },
   food: {
     label: "Food",
     categories: [
@@ -88,7 +100,11 @@ window.menuData = {
         title: "Finger Food",
         items: [
           { name: "French Fries", price: 200 },
-          { name: "Big French Fries", price: 350 }
+          { name: "Big French Fries", price: 350 },
+          { name: "Chicken Tenders", comingSoon: true },
+          { name: "Chicken Wings", comingSoon: true },
+          { name: "Suxhuk Bites", comingSoon: true },
+          { name: "Panko Shrimps", comingSoon: true }
         ]
       }
     ]
