@@ -18,26 +18,41 @@ window.menuData = {
         id: "breakfast-brunch",
         title: "Breakfast & Brunch",
         items: [
-          { name: "Tosk Klasik", price: 150 },
-          { name: "Tost Avokado", price: 400 },
-          { name: "Veze sy", price: 400 },
-          { name: "Omlete", price: 400 },
-          { name: "Extra Omlete", price: 500 },
+          {
+            name: "Tost Klasik",
+            price: 150,
+            description: "Proshutë pule, guda, majonez."
+          },
+          {
+            name: "Tost Avokado",
+            price: 400,
+            description: "Vezë, avokado, pancetë."
+          },
+          {
+            name: "Vezë sy",
+            price: 400,
+            description: "Shoqëruar me djathë të bardhë, domate, kastravec, salcice."
+          },
+          {
+            name: "Omëletë",
+            price: 400,
+            description: "Shoqëruar me djathë të bardhë, domate, kastravec, salcice."
+          },
           { name: "Briosh", price: 150 },
           { name: "Pancakes me fruta dhe nutella", price: 500 },
-          { name: "Pancakes me fruta dhe mjalte", price: 450 },
-          { name: "Petulla me mjalte", price: 350 },
+          { name: "Pancakes me fruta dhe mjaltë", price: 450 },
+          { name: "Petulla me mjaltë", price: 350 },
           { name: "Petulla me Nutella", price: 350 },
           { name: "Petulla + Pancakes me nutella dhe fruta", price: 750 }
         ]
       },
       {
         id: "soups",
-        title: "Supe / Soups",
+        title: "Supë / Soups",
         items: [
-          { name: "Supe Karrote & Xhinxher", price: 250 },
-          { name: "Supe Brokoli", price: 300 },
-          { name: "Supe Pule", price: 300 }
+          { name: "Supë Karrota & Xhenxhefil", price: 250 },
+          { name: "Supë Brokoli", price: 300 },
+          { name: "Supë Pule", price: 300 }
         ]
       },
       {
@@ -78,7 +93,7 @@ window.menuData = {
           {
             name: "Spaghetti Art Thur",
             price: 450,
-            description: "Pesto borziloku, salcicë, panna, pomodorini."
+            description: "Pesto borziloku, salcice, panna, pomodorini."
           },
           {
             name: "Spaghetti al Pomodoro",
@@ -104,7 +119,7 @@ window.menuData = {
       },
       {
         id: "sweet-crepes",
-        title: "Krepa te embel / Sweet Crepes",
+        title: "Krepa të ëmbël / Sweet Crepes",
         items: [
           { name: "Nutella", price: 200 },
           {
@@ -120,23 +135,23 @@ window.menuData = {
           {
             name: "Oreo",
             price: 280,
-            description: "Oreo, cokollate e bardhe dhe biskote."
+            description: "Oreo, çokollatë e bardhë dhe biskotë."
           },
           {
             name: "Malibu",
             price: 250,
-            description: "Cokollate e bardhe, arre kokos dhe rum Malibu."
+            description: "Çokollatë e bardhë, arrë kokosi dhe rum Malibu."
           }
         ]
       },
       {
         id: "savory-crepes",
-        title: "Krepa te kripur / Savory Crepes",
+        title: "Krepa të kripura / Savory Crepes",
         items: [
           {
             name: "Lunch",
             price: 300,
-            description: "Krem djathi, guda, proshute pule dhe domate."
+            description: "Krem djathi, guda, proshutë pule dhe domate."
           },
           {
             name: "Berlin",
@@ -151,7 +166,7 @@ window.menuData = {
           {
             name: "Alla Crema",
             price: 300,
-            description: "Krem djathi, proshute pule, guda dhe kerpudhe."
+            description: "Krem djathi, proshutë pule, guda dhe kërpudha."
           }
         ]
       },
@@ -185,24 +200,24 @@ window.menuData = {
           { name: "Dekafeinato", price: 100 },
           { name: "Cappuccino", price: 180 },
           { name: "Cappuccino me kafe", price: 150 },
-          { name: "Cappuccino e Ftohte", price: 250 },
+          { name: "Cappuccino e Ftohtë", price: 250 },
           { name: "Kakao", price: 180 },
-          { name: "Kakao e ftohte", price: 250 },
-          { name: "Cokollate e nxehte", price: 180 },
-          { name: "Cokollate e ftohte", price: 250 },
+          { name: "Kakao e ftohtë", price: 250 },
+          { name: "Çokollatë e nxehtë", price: 180 },
+          { name: "Çokollatë e ftohtë", price: 250 },
           { name: "Salep", price: 180 },
-          { name: "Qumesht gote", price: 100 },
-          { name: "Caj Bustine", price: 80 },
-          { name: "Caj Bio", price: 200 }
+          { name: "Qumësht gotë", price: 100 },
+          { name: "Çaj Bustine", price: 80 },
+          { name: "Çaj Bio", price: 200 }
         ]
       },
       {
         id: "cold-drinks",
         title: "Freskuese / Cold Drinks",
         items: [
-          { name: "Uje Natyral", price: 80 },
-          { name: "Uje me Gaz", price: 80 },
-          { name: "Uje me Vitamina", price: 150 },
+          { name: "Ujë Natyral", price: 80 },
+          { name: "Ujë me Gaz", price: 80 },
+          { name: "Ujë me Vitamina", price: 150 },
           { name: "Coca Cola", price: 180 },
           { name: "Fanta", price: 180 },
           { name: "Soda", price: 180 },
@@ -220,11 +235,11 @@ window.menuData = {
       },
       {
         id: "beer-wine",
-        title: "Vere & Birra · Wine & Beer",
+        title: "Verë & Birra · Wine & Beer",
         items: [
-          { name: "Vere me Gote (Giacondi)", price: 200 },
-          { name: "Vere me Gote (Nespolino)", price: 350 },
-          { name: "Vere Shishe Nespolino", price: 1850 },
+          { name: "Verë me gotë (Giacondi)", price: 200 },
+          { name: "Verë me gotë (Nespolino)", price: 350 },
+          { name: "Verë shishe Nespolino", price: 1850 },
           { name: "Heineken", price: 350 },
           { name: "Peroni", price: 200 },
           { name: "Leffe", price: 450 },
@@ -247,7 +262,7 @@ window.menuData = {
       },
       {
         id: "spirits",
-        title: "Alkolike / Spirits",
+        title: "Alkoolike / Spirits",
         items: [
           { name: "Gin Bombay", price: 450 },
           { name: "Gin Gordons", price: 300 },
