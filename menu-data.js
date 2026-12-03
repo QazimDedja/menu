@@ -32,19 +32,43 @@ window.menuData = {
             price: 550,
             description: "Iceberg, salcë Caesar, pomodorini, krutona, Parmigiano, fileto pule, pancetë, misër."
           },
-          { name: "Art Thur", price: 500 },
-          { name: "Greke", price: 400 }
+          {
+            name: "Art Thur",
+            price: 500,
+            description: "Pomodorini, qepë e kuqe, avokado, djathë i bardhë."
+          },
+          {
+            name: "Greke",
+            price: 400,
+            description: "Domate, kastravec, qepë, spec, djathë, sallatë jeshile, ullinj."
+          }
         ]
       },
       {
         id: "pasta",
         title: "Pasta",
         items: [
-          { name: "Penne Bolognese", price: 550 },
-          { name: "Penne alla Vodka", price: 500 },
-          { name: "Spaghetti Art Thur", price: 450 },
+          {
+            name: "Penne Bolognese",
+            price: 550,
+            description: "Salse domate me mish të grirë viçi."
+          },
+          {
+            name: "Penne alla Vodka",
+            price: 500,
+            description: "Salse domate, pesto borziloku, hudher, vodka, pancetë."
+          },
+          {
+            name: "Spaghetti Art Thur",
+            price: 450,
+            description: "Pesto borziloku, salcicë, panna, pomodorini."
+          },
           { name: "Spaghetti al Pomodoro", price: 450 },
-          { name: "Penne Arrabiata", price: 400 }
+          {
+            name: "Penne Arrabiata",
+            price: 400,
+            description: "Salse domate, spec djegës, hudher."
+          }
         ]
       },
       {
@@ -52,9 +76,9 @@ window.menuData = {
         title: "Burgers & Sandwiches",
         items: [
           { name: "Smash Burger", price: 450 },
-          { name: "Crispy Chicken Burger", price: 500 },
-          { name: "Burger", price: 550 },
-          { name: "Sweet Chilli Chicken Sandwich", price: 350 }
+          { name: "Crispy Chicken Burger", price: 500, comingSoon: true },
+          { name: "Burger", price: 550, comingSoon: true },
+          { name: "Sweet Chilli Chicken Sandwich", price: 350, comingSoon: true }
         ]
       },
       {
@@ -79,28 +103,56 @@ window.menuData = {
         title: "Krepa te embel / Sweet Crepes",
         items: [
           { name: "Nutella", price: 200 },
-          { name: "Delizia", price: 230 },
-          { name: "Lidia", price: 280 },
-          { name: "Oreo", price: 280 },
-          { name: "Malibu", price: 250 }
+          {
+            name: "Delizia",
+            price: 230,
+            description: "Nutella dhe biskota."
+          },
+          {
+            name: "Lidia",
+            price: 280,
+            description: "Nutella, banane dhe biskota."
+          },
+          {
+            name: "Oreo",
+            price: 280,
+            description: "Oreo, cokollate e bardhe dhe biskote."
+          },
+          {
+            name: "Malibu",
+            price: 250,
+            description: "Cokollate e bardhe, arre kokos dhe rum Malibu."
+          }
         ]
       },
       {
         id: "savory-crepes",
         title: "Krepa te kripur / Savory Crepes",
         items: [
-          { name: "Lunch", price: 300 },
-          { name: "Berlin", price: 300 },
+          {
+            name: "Lunch",
+            price: 300,
+            description: "Krem djathi, guda, proshute pule dhe domate."
+          },
+          {
+            name: "Berlin",
+            price: 300,
+            description: "Krem djathi, guda, salcice pule dhe ullinj."
+          },
           { name: "Spicy", price: 350 },
-          { name: "Alla Crema", price: 300 }
+          {
+            name: "Alla Crema",
+            price: 300,
+            description: "Krem djathi, proshute pule, guda dhe kerpudhe."
+          }
         ]
       },
       {
         id: "finger-food",
         title: "Finger Food",
         items: [
+          { name: "Small French Fries", price: 150 },
           { name: "French Fries", price: 200 },
-          { name: "Big French Fries", price: 350 },
           { name: "Chicken Tenders", comingSoon: true },
           { name: "Chicken Wings", comingSoon: true },
           { name: "Suxhuk Bites", comingSoon: true },
@@ -149,7 +201,7 @@ window.menuData = {
           { name: "B52", price: 200 },
           { name: "Bravo", price: 200 },
           { name: "Ice Tea", price: 180 },
-          { name: "Zheeps", price: 180 },
+          { name: "Tonic Water", price: 180 },
           { name: "Bitter", price: 150 },
           { name: "Crodino", price: 150 },
           { name: "Red Bull", price: 350 },
@@ -160,7 +212,7 @@ window.menuData = {
       },
       {
         id: "beer-wine",
-        title: "Vinoteka / Birraria · Wine & Beer",
+        title: "Vere & Birra · Wine & Beer",
         items: [
           { name: "Vere me Gote (Giacondi)", price: 200 },
           { name: "Vere me Gote (Nespolino)", price: 350 },
@@ -180,7 +232,7 @@ window.menuData = {
         items: [
           { name: "Gin Bombay", price: 450 },
           { name: "Gin Gordons", price: 300 },
-          { name: "Baylis", price: 350 },
+          { name: "Baileys", price: 350 },
           { name: "Vodka", price: 350 },
           { name: "Disaronno", price: 400 },
           { name: "Sambuca", price: 350 },
