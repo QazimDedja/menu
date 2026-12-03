@@ -15,6 +15,23 @@ window.menuData = {
     label: "Food",
     categories: [
       {
+        id: "breakfast-brunch",
+        title: "Breakfast & Brunch",
+        items: [
+          { name: "Tosk Klasik", price: 150 },
+          { name: "Tost Avokado", price: 400 },
+          { name: "Veze sy", price: 400 },
+          { name: "Omlete", price: 400 },
+          { name: "Extra Omlete", price: 500 },
+          { name: "Briosh", price: 150 },
+          { name: "Pancakes me fruta dhe nutella", price: 500 },
+          { name: "Pancakes me fruta dhe mjalte", price: 450 },
+          { name: "Petulla me mjalte", price: 350 },
+          { name: "Petulla me Nutella", price: 350 },
+          { name: "Petulla + Pancakes me nutella dhe fruta", price: 750 }
+        ]
+      },
+      {
         id: "soups",
         title: "Supe / Soups",
         items: [
@@ -79,23 +96,6 @@ window.menuData = {
           { name: "Crispy Chicken Burger", price: 500, comingSoon: true },
           { name: "Burger", price: 550, comingSoon: true },
           { name: "Sweet Chilli Chicken Sandwich", price: 350, comingSoon: true }
-        ]
-      },
-      {
-        id: "breakfast-brunch",
-        title: "Breakfast & Brunch",
-        items: [
-          { name: "Tosk Klasik", price: 150 },
-          { name: "Tost Avokado", price: 400 },
-          { name: "Veze sy", price: 400 },
-          { name: "Omlete", price: 400 },
-          { name: "Extra Omlete", price: 500 },
-          { name: "Briosh", price: 150 },
-          { name: "Pancakes me fruta dhe nutella", price: 500 },
-          { name: "Pancakes me fruta dhe mjalte", price: 450 },
-          { name: "Petulla me mjalte", price: 350 },
-          { name: "Petulla me Nutella", price: 350 },
-          { name: "Petulla + Pancakes me nutella dhe fruta", price: 750 }
         ]
       },
       {
@@ -227,6 +227,17 @@ window.menuData = {
         ]
       },
       {
+        id: "cocktails",
+        title: "Cocktails",
+        items: [
+          { name: "Aperol Spritz", price: 500 },
+          { name: "Bombay Tonic", price: 600 },
+          { name: "Gordons Tonic", price: 400 },
+          { name: "Vodka Tonic", price: 600 },
+          { name: "Vodka Lemon", price: 600 }
+        ]
+      },
+      {
         id: "spirits",
         title: "Alkolike / Spirits",
         items: [
@@ -249,17 +260,6 @@ window.menuData = {
           { name: "Raki", price: 100 },
           { name: "Tequila", price: 250 },
           { name: "J&B", price: 350 }
-        ]
-      },
-      {
-        id: "cocktails",
-        title: "Cocktails",
-        items: [
-          { name: "Aperol Spritz", price: 500 },
-          { name: "Bombay Tonic", price: 600 },
-          { name: "Gordons Tonic", price: 400 },
-          { name: "Vodka Tonic", price: 600 },
-          { name: "Vodka Lemon", price: 600 }
         ]
       }
     ]
