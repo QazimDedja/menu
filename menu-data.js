@@ -80,7 +80,11 @@ window.menuData = {
             price: 450,
             description: "Pesto borziloku, salcicë, panna, pomodorini."
           },
-          { name: "Spaghetti al Pomodoro", price: 450 },
+          {
+            name: "Spaghetti al Pomodoro",
+            price: 450,
+            description: "Salse pomodorini."
+          },
           {
             name: "Penne Arrabiata",
             price: 400,
@@ -139,7 +143,11 @@ window.menuData = {
             price: 300,
             description: "Krem djathi, guda, salcice pule dhe ullinj."
           },
-          { name: "Spicy", price: 350 },
+          {
+            name: "Spicy",
+            price: 350,
+            description: "Krem djathi, guda, spinata piccante, spec dhe Tabasco."
+          },
           {
             name: "Alla Crema",
             price: 300,
@@ -223,7 +231,7 @@ window.menuData = {
           { name: "Stella Artois", price: 300 },
           { name: "Paulaner", price: 450 },
           { name: "Birre pa Alcohol", price: 300 },
-          { name: "Corona", price: 400 }
+          { name: "Budweiser 0.33l", price: 200 }
         ]
       },
       {
